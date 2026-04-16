@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags não Visuais</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            background-color: antiquewhite;
+            color: rgb(160, 95, 95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        section{
+            display: flex;
+            gap: 20px;
+            padding: 9.5rem;
+            border: 10px solid rgb(160, 95, 95);
+        }
+        div{
+            flex: 1;
+            border: 2px solid rgb(160, 95, 95);
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px;
+            border-radius: 12px;
+        }
+        footer{
+            background-color: rgb(24, 24, 24);
+            color: white;
+            text-align: center;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+        <!--
+        Tags semânticas
+
+    section - agrupamento temático de conteúdo
+    div - divisão ou seção
+    article - conteúdo auto contido
+    header - cabeçalho do documento
+    nav - agrupa os links de navegação
+    aside - de lado (ex:aba de navegação lateral) relacionado com o conteúdo em volta
+    details - exibe detalhes que pode ser exibidos ou escondido com css -->
+    <header>
+        <h1>Tags não Visuais</h1>
+    </header>
+    <main>
+        <section>
+            <div>
+                <h2>Sou a primeira div</h2>
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.<br>
+                    Iste nihil quo, aliquid sint quibusdam fuga perspiciatis quia obcaecati voluptate.<br>
+                    Cumque eaque ullam natus eius? Molestiae. <br>
+                </p>
+            </div>
+            <div>
+                <h2>Sou a segunda div</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+                    Quo obcaecati expedita unde esse optio, eos pariatur ab necessitatibus amet.<br>
+                    Aut quaerat vero corrupti fugiat veritatis. <br>
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;Leonardo Bahr em 2026</p>
+    </footer>
+</body>
+</html>
